@@ -980,10 +980,10 @@ body::after {
 }
 
 /* =========================================================
-   2. TEXTE "JOYEUX NOËL" AU MILIEU (100 % CSS, FIXE AU SCROLL)
+   2. TEXTE "BONNE ANNÉE" AU MILIEU (100 % CSS, FIXE AU SCROLL)
    ========================================================= */
 html::after {
-  content: "Joyeux Noël";
+  content: "Bonne année";
   position: fixed; /* Reste visible au milieu pendant le scroll */
   top: 46px;
   left: 50%;
@@ -994,10 +994,10 @@ html::after {
   font-size: 20px;
   font-weight: 900;
   color: #e61960;
-  animation: joyeuxNoelEclat 4.5s infinite;
+  animation: bonneAnneeEclat 4.5s infinite;
 }
 
-@keyframes joyeuxNoelEclat {
+@keyframes bonneAnneeEclat {
   /* Écriture lettre par lettre (11 caractères) */
   0% {
     clip-path: inset(0 100% 0 0);
